@@ -1,0 +1,42 @@
+﻿@model IEnumerable<insuranceProject.Models.DataModels.TblEmployee>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title">Ekip Üyelerimiz</h4>
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th> #</th>
+                        <th> Adı Soyadı</th>
+                        <th> Departman</th>
+                        <th> Sil </th>
+                        <th>Güncelle</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td class="py-1">
+                                <img src="@item.Image" alt="image" />
+                            </td>
+                            <td>@item.NameSurname </td>
+                            <td>@item.role </td>
+                            <td><a href="/Employee/DeleteEmployee/@item.EmployeeId" class="btn btn-danger">Sil</a></td>
+                            <td><a href="/Employee/DeleteEmployee/@item.EmployeeId" class="btn btn-warning">Güncelle</a></td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+            <br />
+            <a href="/Employee/CreateEmployee/" class="btn btn-primary">Yeni Üye Ekle</a>
+        </div>
+    </div>
+</div>
+

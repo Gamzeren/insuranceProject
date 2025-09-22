@@ -1,0 +1,29 @@
+﻿@model insuranceProject.Models.DataModels.TblFeature
+
+@{
+    ViewBag.Title = "CreateFeature";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title">Yeni Özellik Ekle</h4>
+        <form class="forms-sample" method="post">
+            <div class="form-group">
+                <label>Özellik Adı</label>
+                <input type="text" class="form-control" placeholder="Özellik Adı" name="FeatureTitle">
+            </div>
+            <div class="form-group">
+                <label>Özellik Açıklaması</label>
+                <input type="text" class="form-control" placeholder="Özellik Açıklaması" name="FeatureDescription">
+            </div>
+            <div class="form-group">
+                <label>Icon</label>
+                <input type="text" class="form-control" placeholder="Icon" name="FeatureIcon">
+            </div>
+            <button type="submit" class="btn btn-primary mr-2">Ekle</button>
+            <button class="btn btn-light">İptal Et</button>
+        </form>
+    </div>
+</div>
+

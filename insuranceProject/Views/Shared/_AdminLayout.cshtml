@@ -1,0 +1,148 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Life Sure Admin Paneli</title>
+    <!-- base:css -->
+    <link rel="stylesheet" href="vendors/mdi/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="vendors/feather/feather.css">
+    <link rel="stylesheet" href="vendors/base/vendor.bundle.base.css">
+    <!-- endinject -->
+    <!-- plugin css for this page -->
+    <link rel="stylesheet" href="vendors/flag-icon-css/css/flag-icon.min.css" />
+    <link rel="stylesheet" href="vendors/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="vendors/jquery-bar-rating/fontawesome-stars-o.css">
+    <link rel="stylesheet" href="vendors/jquery-bar-rating/fontawesome-stars.css">
+    <!-- End plugin css for this page -->
+    <!-- inject:css -->
+    <link rel="stylesheet" href="/regal-1.0.0/css/style.css">
+    <!-- endinject -->
+    <link rel="shortcut icon" href="/regal-1.0.0/images/favicon.png" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container-scroller">
+        <!-- partial:partials/_navbar.html -->
+        <nav class="navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row">
+            <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
+                <a class="navbar-brand brand-logo" href="index.html"><img src="/regal-1.0.0/images/logo.svg" alt="logo" /></a>
+                <a class="navbar-brand brand-logo-mini" href="index.html"><img src="/regal-1.0.0/images/logo-mini.svg" alt="logo" /></a>
+            </div>
+        </nav>
+        <!-- partial -->
+        <div class="container-fluid page-body-wrapper">
+            <!-- partial:partials/_sidebar.html -->
+            <nav class="sidebar sidebar-offcanvas" id="sidebar">
+                <div class="user-profile">
+                    <div class="user-image">
+                        <img src="/regal-1.0.0/images/faces/face28.png">
+                    </div>
+                    <div class="user-name">
+                        Life Sure
+                    </div>
+                    <div class="user-designation">
+                        Admin Paneli
+                    </div>
+                </div>
+                <ul class="nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Default/Index/">
+                            <i class="fa fa-home menu-icon"></i>
+                            <span class="menu-title">Anasayfa</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="/About/Index/" class="nav-link">
+                            <i class="fa fa-info-circle menu-icon"></i>
+                            <span class="menu-title">Hakkımızda</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Features/Index/">
+                            <i class="fa fa-cogs menu-icon"></i>
+                            <span class="menu-title">Özellikler</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Employee/Index/">
+                            <i class="fa fa-users menu-icon"></i>
+                            <span class="menu-title">Ekip Üyeleri</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Questions/Index/">
+                            <i class="fa fa-question-circle menu-icon"></i>
+                            <span class="menu-title">Sık Sorulan Sorular</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Service/Index/">
+                            <i class="fa fa-briefcase menu-icon"></i>
+                            <span class="menu-title">Hizmetler</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Testimonial/Index/">
+                            <i class="fa fa-handshake menu-icon"></i>
+                            <span class="menu-title">Referanslar</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="docs/documentation.html">
+                            <i class="fa fa-envelope menu-icon"></i>
+                            <span class="menu-title">İletişim</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <!-- partial -->
+            <div class="main-panel">
+                <div class="content-wrapper">
+                    @RenderBody()
+                </div>
+                <!-- content-wrapper ends -->
+                <!-- partial:partials/_footer.html -->
+                <footer class="footer">
+                    <div class="d-sm-flex justify-content-center justify-content-sm-between">
+                        <span class="text-muted d-block text-center text-sm-left d-sm-inline-block">Copyright © bootstrapdash.com 2020</span>
+                        <span class="float-none float-sm-right d-block mt-1 mt-sm-0 text-center"> Free <a href="https://www.bootstrapdash.com/" target="_blank">Bootstrap dashboard templates</a> from Bootstrapdash.com</span>
+                    </div>
+                    <span class="text-muted d-block text-center text-sm-left d-sm-inline-block mt-2">Distributed By: <a href="https://www.themewagon.com/" target="_blank">ThemeWagon</a></span>
+                </footer>
+
+                <!-- partial -->
+            </div>
+            <!-- main-panel ends -->
+        </div>
+        <!-- page-body-wrapper ends -->
+    </div>
+    <!-- container-scroller -->
+    <!-- base:js -->
+    <script src="/regal-1.0.0/vendors/base/vendor.bundle.base.js"></script>
+    <!-- endinject -->
+    <!-- Plugin js for this page-->
+    <!-- End plugin js for this page-->
+    <!-- inject:js -->
+    <script src="/regal-1.0.0/js/off-canvas.js"></script>
+    <script src="/regal-1.0.0/js/hoverable-collapse.js"></script>
+    <script src="/regal-1.0.0/js/template.js"></script>
+    <!-- endinject -->
+    <!-- plugin js for this page -->
+    <script src="/regal-1.0.0/vendors/chart.js/Chart.min.js"></script>
+    <script src="/regal-1.0.0/vendors/jquery-bar-rating/jquery.barrating.min.js"></script>
+    <!-- End plugin js for this page -->
+    <!-- Custom js for this page-->
+    <script src="/regal-1.0.0/js/dashboard.js"></script>
+    <!-- End custom js for this page-->
+</body>
+
+</html>

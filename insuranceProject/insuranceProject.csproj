@@ -1,0 +1,1192 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A29A762C-902B-48A8-A495-60375FADFBFC}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>insuranceProject</RootNamespace>
+    <AssemblyName>insuranceProject</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44332</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Newtonsoft.JsonResult, Version=1.0.5778.10762, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.JsonResult.1.0.5778.10762\lib\net40\Newtonsoft.JsonResult.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.2.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.9.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.9\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.9\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.9\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_GlobalResources\Texts.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Texts.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_GlobalResources\Texts.en.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Texts.en.resx</DependentUpon>
+    </Compile>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="Controllers\AboutController.cs" />
+    <Compile Include="Controllers\DefaultController.cs" />
+    <Compile Include="Controllers\EmployeeController.cs" />
+    <Compile Include="Controllers\FeaturesController.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\QuestionsController.cs" />
+    <Compile Include="Controllers\ServiceController.cs" />
+    <Compile Include="Controllers\TestimonialController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\Model1.Context.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.Context.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\Model1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\Model1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\TblAbout.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\TblContact.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\TblEmployee.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\TblFeature.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\TblQuestions.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\TblService.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Models\DataModels\TblTestimonial.cs">
+      <DependentUpon>Model1.tt</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Services\GeminiService.cs" />
+    <Compile Include="Services\HuggingFaceService.cs" />
+    <Compile Include="Services\OpenRouterService.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap-grid.css" />
+    <Content Include="Content\bootstrap-grid.min.css" />
+    <Content Include="Content\bootstrap-grid.rtl.css" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css" />
+    <Content Include="Content\bootstrap-reboot.css" />
+    <Content Include="Content\bootstrap-reboot.min.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.css" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css" />
+    <Content Include="Content\bootstrap-utilities.css" />
+    <Content Include="Content\bootstrap-utilities.min.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.css" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css" />
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\bootstrap.rtl.css" />
+    <Content Include="Content\bootstrap.rtl.min.css" />
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="Content\Site.css" />
+    <Content Include="LifeSure-1.0.0\404.html" />
+    <Content Include="LifeSure-1.0.0\about.html" />
+    <Content Include="LifeSure-1.0.0\blog.html" />
+    <Content Include="LifeSure-1.0.0\contact.html" />
+    <Content Include="LifeSure-1.0.0\css\bootstrap.min.css" />
+    <Content Include="LifeSure-1.0.0\css\style.css" />
+    <Content Include="LifeSure-1.0.0\FAQ.html" />
+    <Content Include="LifeSure-1.0.0\feature.html" />
+    <Content Include="LifeSure-1.0.0\img\about-1.png" />
+    <Content Include="LifeSure-1.0.0\img\bg-breadcrumb.jpg" />
+    <Content Include="LifeSure-1.0.0\img\blog-1.png" />
+    <Content Include="LifeSure-1.0.0\img\blog-2.png" />
+    <Content Include="LifeSure-1.0.0\img\blog-3.png" />
+    <Content Include="LifeSure-1.0.0\img\blog-4.png" />
+    <Content Include="LifeSure-1.0.0\img\carousel-2.png" />
+    <Content Include="LifeSure-1.0.0\img\contact-img.png" />
+    <Content Include="LifeSure-1.0.0\img\instagram-footer-1.jpg" />
+    <Content Include="LifeSure-1.0.0\img\instagram-footer-2.jpg" />
+    <Content Include="LifeSure-1.0.0\img\instagram-footer-3.jpg" />
+    <Content Include="LifeSure-1.0.0\img\instagram-footer-4.jpg" />
+    <Content Include="LifeSure-1.0.0\img\instagram-footer-5.jpg" />
+    <Content Include="LifeSure-1.0.0\img\instagram-footer-6.jpg" />
+    <Content Include="LifeSure-1.0.0\img\team-1.jpg" />
+    <Content Include="LifeSure-1.0.0\img\team-2.jpg" />
+    <Content Include="LifeSure-1.0.0\img\team-3.jpg" />
+    <Content Include="LifeSure-1.0.0\img\team-4.jpg" />
+    <Content Include="LifeSure-1.0.0\img\testimonial-1.jpg" />
+    <Content Include="LifeSure-1.0.0\img\testimonial-2.jpg" />
+    <Content Include="LifeSure-1.0.0\img\testimonial-3.jpg" />
+    <Content Include="LifeSure-1.0.0\index.html" />
+    <Content Include="LifeSure-1.0.0\js\main.js" />
+    <Content Include="LifeSure-1.0.0\lib\animate\animate.css" />
+    <Content Include="LifeSure-1.0.0\lib\animate\animate.min.css" />
+    <Content Include="LifeSure-1.0.0\lib\counterup\counterup.min.js" />
+    <Content Include="LifeSure-1.0.0\lib\easing\easing.js" />
+    <Content Include="LifeSure-1.0.0\lib\easing\easing.min.js" />
+    <Content Include="LifeSure-1.0.0\lib\lightbox\css\lightbox.min.css" />
+    <Content Include="LifeSure-1.0.0\lib\lightbox\images\close.png" />
+    <Content Include="LifeSure-1.0.0\lib\lightbox\images\loading.gif" />
+    <Content Include="LifeSure-1.0.0\lib\lightbox\images\next.png" />
+    <Content Include="LifeSure-1.0.0\lib\lightbox\images\prev.png" />
+    <Content Include="LifeSure-1.0.0\lib\lightbox\js\lightbox.min.js" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\ajax-loader.gif" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\owl.carousel.css" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\owl.carousel.min.css" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\owl.theme.default.css" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\owl.theme.default.min.css" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\owl.theme.green.css" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\owl.theme.green.min.css" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\assets\owl.video.play.png" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\owl.carousel.js" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\owl.carousel.min.js" />
+    <Content Include="LifeSure-1.0.0\lib\waypoints\waypoints.min.js" />
+    <Content Include="LifeSure-1.0.0\lib\wow\wow.js" />
+    <Content Include="LifeSure-1.0.0\lib\wow\wow.min.js" />
+    <Content Include="LifeSure-1.0.0\LICENSE.txt" />
+    <Content Include="LifeSure-1.0.0\life-insurance-website-template.jpg" />
+    <Content Include="LifeSure-1.0.0\READ-ME.txt" />
+    <Content Include="LifeSure-1.0.0\service.html" />
+    <Content Include="LifeSure-1.0.0\team.html" />
+    <Content Include="LifeSure-1.0.0\testimonial.html" />
+    <Content Include="Models\DataModels\Model1.Context.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <LastGenOutput>Model1.Context.cs</LastGenOutput>
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Content>
+    <Content Include="Models\DataModels\Model1.tt">
+      <Generator>TextTemplatingFileGenerator</Generator>
+      <DependentUpon>Model1.edmx</DependentUpon>
+      <LastGenOutput>Model1.cs</LastGenOutput>
+    </Content>
+    <Content Include="regal-1.0.0\.gitattributes" />
+    <Content Include="regal-1.0.0\.gitignore" />
+    <Content Include="regal-1.0.0\css\style.css" />
+    <Content Include="regal-1.0.0\docs\documentation.html" />
+    <Content Include="regal-1.0.0\docs\documentation.js" />
+    <Content Include="regal-1.0.0\gulpfile.js" />
+    <Content Include="regal-1.0.0\images\auth\lockscreen-bg.jpg" />
+    <Content Include="regal-1.0.0\images\auth\login-bg.jpg" />
+    <Content Include="regal-1.0.0\images\auth\register-bg.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face1.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face13.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face2.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face28.png" />
+    <Content Include="regal-1.0.0\images\faces\face3.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face4.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face5.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face6.jpg" />
+    <Content Include="regal-1.0.0\images\faces\face7.jpg" />
+    <Content Include="regal-1.0.0\images\favicon.png" />
+    <Content Include="regal-1.0.0\images\logo-dark.svg" />
+    <Content Include="regal-1.0.0\images\logo-mini.svg" />
+    <Content Include="regal-1.0.0\images\logo.svg" />
+    <Content Include="regal-1.0.0\index.html" />
+    <Content Include="regal-1.0.0\js\chart.js" />
+    <Content Include="regal-1.0.0\js\dashboard.js" />
+    <Content Include="regal-1.0.0\js\file-upload.js" />
+    <Content Include="regal-1.0.0\js\hoverable-collapse.js" />
+    <Content Include="regal-1.0.0\js\off-canvas.js" />
+    <Content Include="regal-1.0.0\js\select2.js" />
+    <Content Include="regal-1.0.0\js\template.js" />
+    <Content Include="regal-1.0.0\js\typeahead.js" />
+    <Content Include="regal-1.0.0\pages\charts\chartjs.html" />
+    <Content Include="regal-1.0.0\pages\forms\basic_elements.html" />
+    <Content Include="regal-1.0.0\pages\icons\feather-icons.html" />
+    <Content Include="regal-1.0.0\pages\samples\lock-screen.html" />
+    <Content Include="regal-1.0.0\pages\samples\login-2.html" />
+    <Content Include="regal-1.0.0\pages\samples\login.html" />
+    <Content Include="regal-1.0.0\pages\samples\register-2.html" />
+    <Content Include="regal-1.0.0\pages\samples\register.html" />
+    <Content Include="regal-1.0.0\pages\tables\basic-table.html" />
+    <Content Include="regal-1.0.0\pages\ui-features\buttons.html" />
+    <Content Include="regal-1.0.0\pages\ui-features\typography.html" />
+    <Content Include="regal-1.0.0\partials\_footer.html" />
+    <Content Include="regal-1.0.0\partials\_navbar.html" />
+    <Content Include="regal-1.0.0\partials\_sidebar.html" />
+    <Content Include="regal-1.0.0\preview.jpg" />
+    <Content Include="regal-1.0.0\vendors\base\vendor.bundle.base.css" />
+    <Content Include="regal-1.0.0\vendors\base\vendor.bundle.base.js" />
+    <Content Include="regal-1.0.0\vendors\chart.js\Chart.min.js" />
+    <Content Include="regal-1.0.0\vendors\feather\feather.css" />
+    <Content Include="regal-1.0.0\vendors\feather\fonts\feather-webfont.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\css\flag-icon.min.css" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ad.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ae.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\af.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ag.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ai.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\al.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\am.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ao.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\aq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ar.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\as.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\at.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\au.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\aw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ax.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\az.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ba.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\be.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\br.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bs.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\by.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\bz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ca.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ch.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ci.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ck.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\co.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cx.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\cz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\de.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\dj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\dk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\dm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\do.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\dz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ec.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ee.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\eg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\eh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\er.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\es-ct.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\es.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\et.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\eu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\fi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\fj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\fk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\fm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\fo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\fr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ga.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gb-eng.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gb-nir.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gb-sct.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gb-wls.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ge.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gs.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\gy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\hk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\hm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\hn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\hr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ht.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\hu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\id.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ie.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\il.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\im.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\in.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\io.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\iq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ir.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\is.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\it.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\je.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\jm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\jo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\jp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ke.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\kg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\kh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ki.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\km.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\kn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\kp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\kr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\kw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ky.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\kz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\la.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\lb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\lc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\li.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\lk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\lr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ls.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\lt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\lu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\lv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ly.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ma.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\md.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\me.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ml.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ms.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mx.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\my.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\mz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\na.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\nc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ne.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\nf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ng.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ni.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\nl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\no.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\np.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\nr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\nu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\nz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\om.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pa.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pe.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ph.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ps.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\pw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\py.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\qa.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\re.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ro.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\rs.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ru.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\rw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sa.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\se.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\si.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\so.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ss.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\st.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sx.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\sz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\td.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\th.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\to.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\tz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ua.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ug.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\um.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\un.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\us.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\uy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\uz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\va.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\vc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ve.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\vg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\vi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\vn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\vu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\wf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ws.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\xk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\ye.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\yt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\za.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\zm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\1x1\zw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ad.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ae.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\af.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ag.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ai.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\al.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\am.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ao.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\aq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ar.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\as.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\at.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\au.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\aw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ax.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\az.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ba.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\be.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\br.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bs.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\by.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\bz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ca.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ch.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ci.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ck.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\co.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cx.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\cz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\de.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\dj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\dk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\dm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\do.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\dz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ec.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ee.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\eg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\eh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\er.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\es-ct.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\es.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\et.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\eu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\fi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\fj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\fk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\fm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\fo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\fr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ga.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gb-eng.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gb-nir.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gb-sct.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gb-wls.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ge.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gs.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\gy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\hk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\hm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\hn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\hr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ht.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\hu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\id.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ie.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\il.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\im.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\in.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\io.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\iq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ir.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\is.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\it.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\je.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\jm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\jo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\jp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ke.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\kg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\kh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ki.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\km.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\kn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\kp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\kr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\kw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ky.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\kz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\la.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\lb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\lc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\li.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\lk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\lr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ls.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\lt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\lu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\lv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ly.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ma.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\md.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\me.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ml.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mo.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mp.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mq.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ms.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mx.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\my.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\mz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\na.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\nc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ne.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\nf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ng.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ni.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\nl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\no.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\np.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\nr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\nu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\nz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\om.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pa.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pe.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ph.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ps.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\pw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\py.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\qa.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\re.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ro.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\rs.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ru.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\rw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sa.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sb.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sd.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\se.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sh.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\si.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\so.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ss.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\st.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sx.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\sz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\td.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\th.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tj.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tl.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\to.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tr.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tv.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tw.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\tz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ua.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ug.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\um.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\un.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\us.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\uy.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\uz.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\va.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\vc.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ve.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\vg.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\vi.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\vn.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\vu.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\wf.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ws.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\xk.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\ye.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\yt.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\za.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\zm.svg" />
+    <Content Include="regal-1.0.0\vendors\flag-icon-css\flags\4x3\zw.svg" />
+    <Content Include="regal-1.0.0\vendors\font-awesome\css\font-awesome.min.css" />
+    <Content Include="regal-1.0.0\vendors\font-awesome\fonts\fontawesome-webfont.svg" />
+    <Content Include="regal-1.0.0\vendors\jquery-bar-rating\fontawesome-stars-o.css" />
+    <Content Include="regal-1.0.0\vendors\jquery-bar-rating\fontawesome-stars.css" />
+    <Content Include="regal-1.0.0\vendors\jquery-bar-rating\jquery.barrating.min.js" />
+    <Content Include="regal-1.0.0\vendors\jquery-file-upload\jquery.uploadfile.min.js" />
+    <Content Include="regal-1.0.0\vendors\jquery-file-upload\uploadfile.css" />
+    <Content Include="regal-1.0.0\vendors\jquery.repeater\jquery.repeater.min.js" />
+    <Content Include="regal-1.0.0\vendors\mdi\css\materialdesignicons.min.css" />
+    <Content Include="regal-1.0.0\vendors\mdi\fonts\materialdesignicons-webfont.svg" />
+    <Content Include="regal-1.0.0\vendors\progressbar.js\progressbar.min.js" />
+    <Content Include="regal-1.0.0\vendors\select2-bootstrap-theme\select2-bootstrap.min.css" />
+    <Content Include="regal-1.0.0\vendors\select2\select2.min.css" />
+    <Content Include="regal-1.0.0\vendors\select2\select2.min.js" />
+    <Content Include="regal-1.0.0\vendors\typeahead.js\typeahead.bundle.min.js" />
+    <Content Include="Scripts\bootstrap.bundle.js" />
+    <Content Include="Scripts\bootstrap.bundle.min.js" />
+    <Content Include="Scripts\bootstrap.esm.js" />
+    <Content Include="Scripts\bootstrap.esm.min.js" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <EntityDeploy Include="Models\DataModels\Model1.edmx">
+      <Generator>EntityModelCodeGenerator</Generator>
+      <LastGenOutput>Model1.Designer.cs</LastGenOutput>
+    </EntityDeploy>
+    <Content Include="Models\DataModels\Model1.edmx.diagram">
+      <DependentUpon>Model1.edmx</DependentUpon>
+    </Content>
+    <Content Include="LifeSure-1.0.0\img\Thumbs.db" />
+    <Content Include="LifeSure-1.0.0\lib\owlcarousel\LICENSE" />
+    <Content Include="LifeSure-1.0.0\lib\waypoints\links.php" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\bootstrap-grid.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\bootstrap-reboot.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\bootstrap-utilities.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\bootstrap.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_floating-labels.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_form-check.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_form-control.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_form-range.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_form-select.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_form-text.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_input-group.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_labels.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\forms\_validation.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\helpers\_clearfix.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\helpers\_colored-links.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\helpers\_position.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\helpers\_ratio.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\helpers\_stretched-link.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\helpers\_text-truncation.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\helpers\_visually-hidden.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_alert.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_border-radius.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_box-shadow.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_breakpoints.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_buttons.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_caret.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_clearfix.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_color-scheme.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_container.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_deprecate.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_forms.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_gradients.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_grid.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_image.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_list-group.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_lists.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_pagination.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_reset-text.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_resize.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_table-variants.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_text-truncate.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_transition.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_utilities.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\mixins\_visually-hidden.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\utilities\_api.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\vendor\_rfs.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_accordion.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_alert.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_badge.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_breadcrumb.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_button-group.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_buttons.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_card.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_carousel.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_close.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_containers.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_dropdown.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_forms.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_functions.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_grid.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_helpers.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_images.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_list-group.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_mixins.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_modal.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_nav.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_navbar.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_offcanvas.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_pagination.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_popover.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_progress.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_reboot.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_root.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_spinners.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_tables.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_toasts.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_tooltip.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_transitions.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_type.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_utilities.scss" />
+    <Content Include="LifeSure-1.0.0\scss\bootstrap\scss\_variables.scss" />
+    <Content Include="regal-1.0.0\.DS_Store" />
+    <Content Include="regal-1.0.0\CHANGELOG.md" />
+    <Content Include="regal-1.0.0\css\.DS_Store" />
+    <Content Include="regal-1.0.0\css\maps\.DS_Store" />
+    <Content Include="regal-1.0.0\css\maps\style.css.map" />
+    <Content Include="regal-1.0.0\fonts\.DS_Store" />
+    <Content Include="regal-1.0.0\fonts\karla\.DS_Store" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Bold.eot" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Bold.ttf" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Bold.woff" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Bold.woff2" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Regular.eot" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Regular.ttf" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Regular.woff" />
+    <Content Include="regal-1.0.0\fonts\karla\Karla-Regular.woff2" />
+    <Content Include="regal-1.0.0\images\.DS_Store" />
+    <Content Include="regal-1.0.0\images\auth\.DS_Store" />
+    <Content Include="regal-1.0.0\images\faces\.DS_Store" />
+    <Content Include="regal-1.0.0\js\.DS_Store" />
+    <Content Include="regal-1.0.0\LICENSE.md" />
+    <Content Include="regal-1.0.0\package.json" />
+    <Content Include="regal-1.0.0\pages\.DS_Store" />
+    <Content Include="regal-1.0.0\pages\charts\.DS_Store" />
+    <Content Include="regal-1.0.0\pages\forms\.DS_Store" />
+    <Content Include="regal-1.0.0\pages\icons\.DS_Store" />
+    <Content Include="regal-1.0.0\pages\samples\.DS_Store" />
+    <Content Include="regal-1.0.0\pages\tables\.DS_Store" />
+    <Content Include="regal-1.0.0\pages\ui-features\.DS_Store" />
+    <Content Include="regal-1.0.0\partials\.DS_Store" />
+    <Content Include="regal-1.0.0\README.md" />
+    <Content Include="regal-1.0.0\scss\.DS_Store" />
+    <Content Include="regal-1.0.0\scss\common.scss" />
+    <Content Include="regal-1.0.0\scss\components\.DS_Store" />
+    <Content Include="regal-1.0.0\scss\components\plugin-overrides\.DS_Store" />
+    <Content Include="regal-1.0.0\scss\components\plugin-overrides\_jquery-file-upload.scss" />
+    <Content Include="regal-1.0.0\scss\components\plugin-overrides\_progressbar-js.scss" />
+    <Content Include="regal-1.0.0\scss\components\plugin-overrides\_rating.scss" />
+    <Content Include="regal-1.0.0\scss\components\plugin-overrides\_select2.scss" />
+    <Content Include="regal-1.0.0\scss\components\plugin-overrides\_typeahead.scss" />
+    <Content Include="regal-1.0.0\scss\components\_bootstrap-progress.scss" />
+    <Content Include="regal-1.0.0\scss\components\_buttons.scss" />
+    <Content Include="regal-1.0.0\scss\components\_cards.scss" />
+    <Content Include="regal-1.0.0\scss\components\_checkbox-radio.scss" />
+    <Content Include="regal-1.0.0\scss\components\_dropdown.scss" />
+    <Content Include="regal-1.0.0\scss\components\_forms.scss" />
+    <Content Include="regal-1.0.0\scss\components\_icons.scss" />
+    <Content Include="regal-1.0.0\scss\components\_lists.scss" />
+    <Content Include="regal-1.0.0\scss\components\_preview.scss" />
+    <Content Include="regal-1.0.0\scss\components\_tables.scss" />
+    <Content Include="regal-1.0.0\scss\components\_toggle-switch.scss" />
+    <Content Include="regal-1.0.0\scss\landing-screens\_auth.scss" />
+    <Content Include="regal-1.0.0\scss\mixins\.DS_Store" />
+    <Content Include="regal-1.0.0\scss\mixins\_animation.scss" />
+    <Content Include="regal-1.0.0\scss\mixins\_blockqoute.scss" />
+    <Content Include="regal-1.0.0\scss\mixins\_buttons.scss" />
+    <Content Include="regal-1.0.0\scss\mixins\_cards.scss" />
+    <Content Include="regal-1.0.0\scss\mixins\_misc.scss" />
+    <Content Include="regal-1.0.0\scss\style.scss" />
+    <Content Include="regal-1.0.0\scss\_background.scss" />
+    <Content Include="regal-1.0.0\scss\_dashboard.scss" />
+    <Content Include="regal-1.0.0\scss\_demo.scss" />
+    <Content Include="regal-1.0.0\scss\_fonts.scss" />
+    <Content Include="regal-1.0.0\scss\_footer.scss" />
+    <Content Include="regal-1.0.0\scss\_functions.scss" />
+    <Content Include="regal-1.0.0\scss\_layouts.scss" />
+    <Content Include="regal-1.0.0\scss\_misc.scss" />
+    <Content Include="regal-1.0.0\scss\_navbar.scss" />
+    <Content Include="regal-1.0.0\scss\_reset.scss" />
+    <Content Include="regal-1.0.0\scss\_sidebar.scss" />
+    <Content Include="regal-1.0.0\scss\_typography.scss" />
+    <Content Include="regal-1.0.0\scss\_utilities.scss" />
+    <Content Include="regal-1.0.0\scss\_variables.scss" />
+    <Content Include="regal-1.0.0\scss\_vertical-wrapper.scss" />
+    <Content Include="regal-1.0.0\vendors\.DS_Store" />
+    <Content Include="regal-1.0.0\vendors\base\bootstrap.min.js.map" />
+    <Content Include="regal-1.0.0\vendors\feather\fonts\feather-webfont.eot" />
+    <Content Include="regal-1.0.0\vendors\feather\fonts\feather-webfont.ttf" />
+    <Content Include="regal-1.0.0\vendors\feather\fonts\feather-webfont.woff" />
+    <Content Include="regal-1.0.0\vendors\font-awesome\fonts\fontawesome-webfont.eot" />
+    <Content Include="regal-1.0.0\vendors\font-awesome\fonts\fontawesome-webfont.ttf" />
+    <Content Include="regal-1.0.0\vendors\font-awesome\fonts\fontawesome-webfont.woff" />
+    <Content Include="regal-1.0.0\vendors\font-awesome\fonts\fontawesome-webfont.woff2" />
+    <Content Include="regal-1.0.0\vendors\font-awesome\fonts\FontAwesome.otf" />
+    <Content Include="regal-1.0.0\vendors\jquery-bar-rating\jquery.barrating.min.js.map" />
+    <Content Include="regal-1.0.0\vendors\mdi\css\materialdesignicons.min.css.map" />
+    <Content Include="regal-1.0.0\vendors\mdi\fonts\materialdesignicons-webfont.eot" />
+    <Content Include="regal-1.0.0\vendors\mdi\fonts\materialdesignicons-webfont.ttf" />
+    <Content Include="regal-1.0.0\vendors\mdi\fonts\materialdesignicons-webfont.woff" />
+    <Content Include="regal-1.0.0\vendors\mdi\fonts\materialdesignicons-webfont.woff2" />
+    <None Include="Scripts\jquery-3.7.0.intellisense.js" />
+    <Content Include="Scripts\jquery-3.7.0.js" />
+    <Content Include="Scripts\jquery-3.7.0.min.js" />
+    <Content Include="Scripts\jquery-3.7.0.slim.js" />
+    <Content Include="Scripts\jquery-3.7.0.slim.min.js" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.8.3.js" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\Home\About.cshtml" />
+    <Content Include="Views\Home\Contact.cshtml" />
+    <Content Include="Views\Home\Index.cshtml" />
+    <Content Include="Views\Default\Index.cshtml" />
+    <Content Include="Views\Default\HeadPartial.cshtml" />
+    <Content Include="Views\Default\HeaderPartial.cshtml" />
+    <Content Include="Views\Default\NavbarPartial.cshtml" />
+    <Content Include="Views\Default\SearchPartial.cshtml" />
+    <Content Include="Views\Default\SliderPartial.cshtml" />
+    <Content Include="Views\Default\FeaturePartial.cshtml" />
+    <Content Include="Views\Default\AboutPartial.cshtml" />
+    <Content Include="Views\Default\ServicePartial.cshtml" />
+    <Content Include="Views\Default\QuestionsPartial.cshtml" />
+    <Content Include="Views\Default\EmployeePartial.cshtml" />
+    <Content Include="Views\Default\TestimonialPartial.cshtml" />
+    <Content Include="Views\Default\FooterPartial.cshtml" />
+    <Content Include="Views\Default\ScriptsPartial.cshtml" />
+    <Content Include="Views\Shared\_AdminLayout.cshtml" />
+    <Content Include="Views\About\Index.cshtml" />
+    <Content Include="Views\Features\Index.cshtml" />
+    <Content Include="Views\Features\CreateFeature.cshtml" />
+    <Content Include="Views\Features\UpdateFeature.cshtml" />
+    <Content Include="Views\Employee\Index.cshtml" />
+    <Content Include="Views\Testimonial\Index.cshtml" />
+    <Content Include="Views\Service\Index.cshtml" />
+    <Content Include="Views\Service\CreateService.cshtml" />
+    <Content Include="Views\Questions\Index.cshtml" />
+    <Content Include="Views\Questions\CreateQuestions.cshtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Uploads\Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap.rtl.min.css.map" />
+    <Content Include="Content\bootstrap.rtl.css.map" />
+    <Content Include="Content\bootstrap.min.css.map" />
+    <Content Include="Content\bootstrap.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.rtl.css.map" />
+    <Content Include="Content\bootstrap-utilities.min.css.map" />
+    <Content Include="Content\bootstrap-utilities.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.rtl.css.map" />
+    <Content Include="Content\bootstrap-reboot.min.css.map" />
+    <Content Include="Content\bootstrap-reboot.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.min.css.map" />
+    <Content Include="Content\bootstrap-grid.rtl.css.map" />
+    <Content Include="Content\bootstrap-grid.min.css.map" />
+    <Content Include="Content\bootstrap-grid.css.map" />
+    <None Include="packages.config" />
+    <Content Include="Scripts\bootstrap.min.js.map" />
+    <Content Include="Scripts\bootstrap.js.map" />
+    <Content Include="Scripts\bootstrap.esm.min.js.map" />
+    <Content Include="Scripts\bootstrap.esm.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.min.js.map" />
+    <Content Include="Scripts\bootstrap.bundle.js.map" />
+    <Content Include="Scripts\jquery-3.7.0.slim.min.map" />
+    <Content Include="Scripts\jquery-3.7.0.min.map" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_GlobalResources\Texts.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>Texts.Designer.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_GlobalResources\Texts.en.resx">
+      <Generator>GlobalResourceProxyGenerator</Generator>
+      <LastGenOutput>Texts.en.designer.cs</LastGenOutput>
+    </Content>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>63440</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44332/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

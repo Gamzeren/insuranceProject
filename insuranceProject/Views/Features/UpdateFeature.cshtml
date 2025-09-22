@@ -1,0 +1,30 @@
+﻿@model insuranceProject.Models.DataModels.TblFeature
+
+@{
+    ViewBag.Title = "UpdateFeature";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title">Özellikleri Güncelle</h4>
+        <form class="forms-sample" method="post">
+            <div class="form-group">
+                <input type="hidden" name="FeatureId" value="@Model.FeatureId"/>
+                <label>Özellik Adı</label>
+                <input type="text" class="form-control" placeholder="Özellik Adı" name="FeatureTitle" value="@Model.FeatureTitle">
+            </div>
+            <div class="form-group">
+                <label>Özellik Açıklaması</label>
+                <input type="text" class="form-control" placeholder="Özellik Açıklaması" name="FeatureDescription" value="@Model.FeatureDescription">
+            </div>
+            <div class="form-group">
+                <label>Icon</label>
+                <input type="text" class="form-control" placeholder="Icon" name="FeatureIcon" value="@Model.FeatureIcon">
+            </div>
+            <button type="submit" class="btn btn-primary mr-2">Güncelle</button>
+            <button class="btn btn-light">İptal Et</button>
+        </form>
+    </div>
+</div>
+

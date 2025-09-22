@@ -1,0 +1,38 @@
+﻿@model IEnumerable<insuranceProject.Models.DataModels.TblQuestions>
+
+<div class="container-fluid faq-section bg-light py-5">
+    <div class="container py-5">
+        <div class="row g-5 align-items-center">
+            <div class="col-xl-6 wow fadeInLeft" data-wow-delay="0.2s">
+                <div class="h-100">
+                    <div class="mb-5">
+                        <h4 class="text-primary">Sık Sorulan Sorular (SSS)</h4>
+                        <h1 class="display-4 mb-0">En Çok Merak Edilenler</h1>
+                    </div>
+
+                    <div class="accordion" id="accordionExample">
+                        @foreach (var item in Model)
+                        {
+                            <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button border-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                        @item.QuestionsTitle
+                                    </button>
+                                </h2>
+                                <div id="collapseOne" class="accordion-collapse collapse show active" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                                    <div class="accordion-body rounded">
+                                        @item.QuestionsAnswer
+                                    </div>
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-xl-6 wow fadeInRight" data-wow-delay="0.4s">
+                <img src="/LifeSure-1.0.0/img/carousel-2.png" class="img-fluid w-100" alt="">
+            </div>
+        </div>
+    </div>
+</div>

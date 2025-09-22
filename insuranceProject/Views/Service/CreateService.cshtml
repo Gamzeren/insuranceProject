@@ -1,0 +1,91 @@
+﻿
+@{
+    ViewBag.Title = "CreateService";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="row">
+        <!-- Sol Card - Form -->
+        <div class="col-md-6">
+            <div class="card shadow rounded-3">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Yeni Hizmet Ekle</h5>
+                </div>
+                <div class="card-body">
+                    @using(Html.BeginForm("CreateService", "Service", FormMethod.Post)) {
+                        <div class="mb-3">
+                            <label class="form-label">Başlık</label>
+                            <input type="text" class="form-control" name="Title" placeholder="Hizmet başlığı">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Açıklama</label>
+                            <textarea class="form-control" name="Description" rows="3" placeholder="Hizmet açıklaması"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Resim URL</label>
+                            <input type="text" class="form-control" name="ImageUrl" id="imageUrl" placeholder="Resim URL'si">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Kaydet</button>
+                    }
+                </div>
+            </div>
+        </div>
+
+        <!-- Sağ Card - Yapay Zeka Prompt -->
+        <div class="col-md-6">
+            <div class="card shadow rounded-3">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Yapay Zeka ile Görsel Üret</h5>
+                </div>
+                <div class="card-body">
+                    <div class="mb-3">
+                        <label class="form-label">Prompt</label>
+                        <textarea class="form-control" id="prompt" rows="3" placeholder="Örn: Kasko sigortası "></textarea>
+                    </div>
+                    <button type="button" class="btn btn-success w-100" onclick="generateImage()">Görsel Üret</button>
+
+                    <!-- Üretilen Görsel -->
+                    <div class="mt-3 text-center" id="generatedImageCard" style="display:none;">
+                        <img id="generatedImage" src="" alt="AI Görsel" class="img-fluid rounded">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    async function generateImage() {
+        let prompt = document.getElementById("prompt").value;
+
+        if (!prompt) {
+            alert("Lütfen bir prompt giriniz!");
+            return;
+        }
+
+        // API'ye istek at
+        let response = await fetch('/Service/GenerateImage', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/x-www-form-urlencoded'
+            },
+            body: "prompt=" + encodeURIComponent(prompt)
+        });
+
+        let data = await response.json();
+
+        if (data.success) {
+            // Backend imageUrl döndürüyor!
+            document.getElementById("generatedImage").src = data.imageUrl;
+            document.getElementById("generatedImageCard").style.display = "block";
+
+            // Form inputuna da aynı url'yi bas
+            document.getElementById("imageUrl").value = data.imageUrl;
+        } else {
+            alert("Hata: " + data.error);
+            console.error(data.error);
+        }
+    }
+</script>
+

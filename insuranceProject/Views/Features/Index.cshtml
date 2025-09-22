@@ -1,0 +1,42 @@
+﻿@model IEnumerable<insuranceProject.Models.DataModels.TblFeature>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+<div class="card">
+    <div class="card-body">
+        <h4 class="card-title">Özellikler Tablosu</h4>
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Başlık</th>
+                        <th>Açıklama</th>
+                        <th>Icon</th>
+                        <th>Sil</th>
+                        <th>Güncelle</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.FeatureId</td>
+                            <td>@item.FeatureTitle</td>
+                            <td>@item.FeatureDescription</td>
+                            <td>@item.FeatureIcon</td>
+                            <td><a href="/Features/DeleteFeature/@item.FeatureId" class="btn btn-danger">Sil</a></td>
+                            <td><a href="/Features/UpdateFeature/@item.FeatureId" class="btn btn-warning">Güncelle</a></td>
+                        </tr>
+                    }
+            </table>
+            <br />
+            <a href="/Features/CreateFeature/" class="btn btn-primary">Yeni Özellik Ekle</a>
+        </div>
+    </div>
+</div>
+
