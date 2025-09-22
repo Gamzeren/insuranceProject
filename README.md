@@ -20,7 +20,7 @@ Kullanıcılar içerik girerek **AI tabanlı görsel üretebilir**, admin paneld
 | **Entity Framework (DbFirst)** | Mevcut veritabanı üzerinden güçlü modelleme |
 | **OpenRouterModel (openai/gpt-4o-mini)** | AI ile otomatik içerik & soru üretimi |
 | **HuggingFaceModel (black-forest-labs/FLUX.1-dev)** | Yapay zeka ile görsel üretimi |
-| **.resx Resource Files**       | Türkçe & Fransızca içerik yönetimi |
+| **.resx Resource Files**       | Türkçe & İngilizce içerik yönetimi |
 | **Özel Routing + Content Tables** | İngilizce için sayfa bazlı esnek dil yönetimi |
 | **Bootstrap 5 + FontAwesome**  | Modern ve mobil uyumlu kullanıcı arayüzü |
 | **Razor View Engine**          | Dinamik sayfa render işlemleri |
